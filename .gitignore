@@ -3,3 +3,7 @@ node_modules/
 *.log
 .env
 .env.*
+__pycache__/
+*.egg-info/
+dist/
+launcher/npm/package-lock.json
