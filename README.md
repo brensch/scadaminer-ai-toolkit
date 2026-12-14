@@ -132,7 +132,18 @@ Queries, exports, dashboard saves and scratch tables use NEM Explorer credits
 from the signed-in account. No tool takes a payment or charges a card: credits
 are bought in the web app.
 
+## Try it on Glama
+
+[![NEM Explorer MCP connector](https://glama.ai/mcp/connectors/com.scadaminer/nem-explorer/badges/score.svg)](https://glama.ai/mcp/connectors/com.scadaminer/nem-explorer)
+
+NEM Explorer is listed on Glama as the
+[`com.scadaminer/nem-explorer` connector](https://glama.ai/mcp/connectors/com.scadaminer/nem-explorer).
+There you can browse its tools and quality score, and try it in your browser
+with the [MCP Inspector](https://glama.ai/mcp/inspector) before you add it to
+a client.
+
 ## Links
 
 - App: https://chat.scadaminer.com
+- Glama: https://glama.ai/mcp/connectors/com.scadaminer/nem-explorer
 - Issues: https://github.com/brensch/scadaminer-ai-toolkit/issues
