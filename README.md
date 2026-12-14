@@ -62,6 +62,60 @@ adds it under Organization settings first.
 
 Add a remote (streamable HTTP) server with the URL above.
 
+## What the tools can do
+
+Most of the server's tools only read: they look up units and regions, describe
+tables, and run read-only SQL against the warehouse. The tools below do more
+than read. In Claude, the ones that publish, delete or replace something are
+marked destructive, so Claude asks you before it runs them.
+
+### Publish
+
+Anyone with the link can see what these publish, without signing in.
+
+- `share_artifact` publishes an analysis (charts and text) as a public web
+  page. You can revoke it from the web app.
+- `share_dashboard` publishes one of your saved dashboards at a public link, or
+  takes that link down. This changes who can see the dashboard.
+
+### Delete or replace
+
+- `delete_dashboard` deletes one of your saved dashboards. Support can restore
+  it on request.
+- `save_dashboard` creates a saved dashboard, or replaces one with a new
+  version. Earlier versions are kept.
+
+### Create links to your data
+
+These links are unguessable but not password-protected: anyone you give one to
+can fetch the data.
+
+- `export_data` saves a query result as a CSV file and returns a private
+  download link that expires.
+- `execute_sql` returns large results through a temporary link (24 hours), and
+  can return a live link that re-runs the query when fetched (24 hours).
+- `pin_live_query` keeps a live link working for longer, up to indefinitely.
+  `list_live_queries` lists your links.
+
+### Store
+
+- `store_result` saves a query result as a private scratch table that expires
+  after six hours of disuse.
+- `start_question` records the question being answered with the log of the
+  tool calls, as the [privacy policy](https://chat.scadaminer.com/privacy)
+  describes.
+
+### Send
+
+- `report_gap` sends a short note to the SCADA Miner team about something the
+  tools could not do. It is free.
+
+### Spend credits
+
+Queries, exports, dashboard saves and scratch tables use NEM Explorer credits
+from the signed-in account. No tool takes a payment or charges a card: credits
+are bought in the web app.
+
 ## Links
 
 - App: https://chat.scadaminer.com
