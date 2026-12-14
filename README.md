@@ -62,6 +62,22 @@ adds it under Organization settings first.
 
 Add a remote (streamable HTTP) server with the URL above.
 
+**Clients that only start local (stdio) servers**
+
+Run the launcher package, which proxies to the URL above and opens your browser
+to sign in the first time:
+
+```json
+{
+  "mcpServers": {
+    "nem-explorer": { "command": "npx", "args": ["-y", "nem-explorer-mcp"] }
+  }
+}
+```
+
+Or with Python: `"command": "uvx", "args": ["nem-explorer-mcp"]`. Source and
+details are in [`launcher/`](launcher/).
+
 ## What the tools can do
 
 Most of the server's tools only read: they look up units and regions, describe

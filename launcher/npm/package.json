@@ -1,0 +1,45 @@
+{
+  "name": "nem-explorer-mcp",
+  "version": "0.1.0",
+  "description": "AEMO MCP server for Australia's National Electricity Market (NEM): prices, generation, FCAS, bids. Stdio launcher for NEM Explorer by SCADA Miner.",
+  "mcpName": "com.scadaminer/nem-explorer",
+  "type": "module",
+  "bin": {
+    "nem-explorer-mcp": "bin/nem-explorer-mcp.js"
+  },
+  "files": [
+    "bin",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "mcp-remote": "0.18.3"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "aemo",
+    "nem",
+    "national-electricity-market",
+    "electricity",
+    "energy-market",
+    "australia",
+    "nem-explorer",
+    "scada-miner"
+  ],
+  "homepage": "https://chat.scadaminer.com/docs",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brensch/scadaminer-ai-toolkit.git",
+    "directory": "launcher/npm"
+  },
+  "bugs": {
+    "url": "https://github.com/brensch/scadaminer-ai-toolkit/issues"
+  },
+  "author": "SCADA Miner (https://chat.scadaminer.com)",
+  "license": "MIT"
+}

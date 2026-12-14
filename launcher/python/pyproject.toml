@@ -1,0 +1,48 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "nem-explorer-mcp"
+version = "0.1.0"
+description = "AEMO MCP server for Australia's National Electricity Market (NEM): prices, generation, FCAS, bids. Stdio launcher for NEM Explorer by SCADA Miner."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "SCADA Miner" }]
+requires-python = ">=3.11"
+dependencies = ["fastmcp==4.2.9"]
+keywords = [
+  "mcp",
+  "mcp-server",
+  "model-context-protocol",
+  "aemo",
+  "nem",
+  "national-electricity-market",
+  "electricity",
+  "energy-market",
+  "australia",
+  "nem-explorer",
+  "scada-miner",
+]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Environment :: Console",
+  "Intended Audience :: Science/Research",
+  "Intended Audience :: Developers",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Topic :: Scientific/Engineering",
+  "Topic :: Scientific/Engineering :: Information Analysis",
+]
+
+[project.urls]
+Homepage = "https://chat.scadaminer.com/docs"
+Source = "https://github.com/brensch/scadaminer-ai-toolkit/tree/main/launcher/python"
+Issues = "https://github.com/brensch/scadaminer-ai-toolkit/issues"
+
+[project.scripts]
+nem-explorer-mcp = "nem_explorer_mcp:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/nem_explorer_mcp"]
